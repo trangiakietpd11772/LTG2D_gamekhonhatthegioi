@@ -1,0 +1,8 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/button.uss?fileID=7433441132597879392&amp;guid=a5365a035419c0a4eb8d7da1a9ad2e32&amp;type=3#button" />
+    <engine:Label text="Level select" style="-unity-font-style: bold-and-italic; font-size: 30px; left: auto; color: rgb(222, 108, 6); -unity-text-align: upper-center;" />
+    <engine:Button text="Level 1" name="Level1_btn" style="align-items: center; align-self: center; font-size: 30px; width: 30%;" />
+    <engine:Button text="Level 2" name="Level2_btn" style="align-items: center; align-self: center; font-size: 30px; width: 30%;" />
+    <engine:Button text="Level 3" name="Level3_btn" style="align-items: center; align-self: center; font-size: 30px; width: 30%;" />
+    <engine:Button text="Level 4" name="Level4_btn" style="align-items: center; align-self: center; font-size: 30px; width: 30%;" />
+</engine:UXML>
